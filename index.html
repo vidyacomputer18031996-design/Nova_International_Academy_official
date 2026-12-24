@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nova International Academy | Admissions Open</title>
+  <meta name="description" content="Apply online for admission at Nova International Academy. Learn. Lead. Light the Future." />
+  <link rel="icon" href="logo.jpeg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Scroll progress bar -->
+  <div class="progress" id="progress"></div>
+
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <a href="#home" class="brand">
+      <img src="logo.jpeg" alt="Nova International Academy logo" />
+      <span>Nova <small>International Academy</small></span>
+    </a>
+    <nav id="menu">
+      <a href="#home">Home</a>
+      <a href="#why">Why Nova</a>
+      <a href="#gallery">Campus</a>
+      <a href="#process">Process</a>
+      <a href="#contact">Contact</a>
+      <a href="#admission" class="btn-nav">Apply Now</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="stars" id="stars"></div>
+    <div class="hero-inner">
+      <div class="hero-text reveal">
+        <span class="badge">★ Admission Open · Session 2027–28 · Based on CBSE Pattern</span>
+        <h1>Learn. <span>Lead.</span><br />Light the Future.</h1>
+        <p>Nova International Academy is opening its doors in the new session. Be a part of our very first batch and help us build a school where every child shines.</p>
+        <div class="hero-btns">
+          <a href="#admission" class="btn btn-gold">Apply for Admission</a>
+          <a href="#why" class="btn btn-ghost">Why Nova?</a>
+        </div>
+      </div>
+      <div class="hero-logo reveal">
+        <div class="ring"></div>
+        <div class="ring ring2"></div>
+        <img src="logo.jpeg" alt="Nova International Academy emblem" />
+      </div>
+    </div>
+    <a href="#why" class="scroll-down" aria-label="Scroll down"><span></span></a>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats">
+    <div class="stat reveal"><b>2027–28</b><span>Our Opening Session</span></div>
+    <div class="stat reveal"><b>1st</b><span>Founding Batch</span></div>
+    <div class="stat reveal"><b>CBSE</b><span>Pattern Based</span></div>
+  </section>
+
+  <!-- WHY NOVA -->
+  <section class="section" id="why">
+    <div class="title reveal">
+      <small>What We Offer</small>
+      <h2>Everything Your Child Needs to Shine</h2>
+      <i></i>
+    </div>
+    <div class="cards">
+      <article class="card reveal"><div class="ico">👩‍🏫</div><h3>Qualified & Caring Teachers</h3><p>Teachers who guide every child with patience, care and the right knowledge.</p></article>
+      <article class="card reveal"><div class="ico">📖</div><h3>English Medium · CBSE Pattern</h3><p>English medium education based on the CBSE pattern with a focus on strong concepts.</p></article>
+      <article class="card reveal"><div class="ico">💻</div><h3>Computer & Digital Learning</h3><p>Children learn computers and digital skills to stay ready for tomorrow.</p></article>
+      <article class="card reveal"><div class="ico">🏫</div><h3>Safe & Secure Campus</h3><p>A safe, clean and friendly campus where every child feels welcome.</p></article>
+      <article class="card reveal"><div class="ico">⚽</div><h3>Sports, Music & Culture</h3><p>Sports, music and cultural activities for all-round development.</p></article>
+      <article class="card reveal"><div class="ico">🌟</div><h3>Values & Individual Attention</h3><p>Strong moral values and discipline, with individual attention for every child.</p></article>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="section gallery-sec" id="gallery">
+    <div class="title reveal">
+      <small>Our Campus</small>
+      <h2>A Look Inside Nova</h2>
+      <i></i>
+    </div>
+    <div class="gallery">
+      <figure class="shot reveal"><img src="campus-front (1).jpg" alt="Front view of Nova International Academy building" loading="lazy" /><figcaption>Our School Building</figcaption></figure>
+      <figure class="shot reveal"><img src="campus-front.jpg" alt="Classroom corridor at Nova International Academy" loading="lazy" /><figcaption>Classroom Corridor</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="section dark" id="process">
+    <div class="title reveal light">
+      <small>Simple Steps</small>
+      <h2>Admission Process</h2>
+      <i></i>
+    </div>
+    <div class="steps">
+      <div class="step reveal"><em>1</em><h3>Fill the Form</h3><p>Submit the online admission form below with correct details.</p></div>
+      <div class="step reveal"><em>2</em><h3>We Contact You</h3><p>Our admission team will call or email you shortly.</p></div>
+      <div class="step reveal"><em>3</em><h3>Visit School</h3><p>Meet our teachers and complete document verification.</p></div>
+      <div class="step reveal"><em>4</em><h3>Confirm Seat</h3><p>Complete the formalities and welcome to Nova family!</p></div>
+    </div>
+  </section>
+
+  <!-- ADMISSION FORM -->
+  <section class="section" id="admission">
+    <div class="title reveal">
+      <small>Apply Online</small>
+      <h2>Admission Form</h2>
+      <i></i>
+    </div>
+
+    <form id="admissionForm" class="form reveal" novalidate>
+      <!-- Honeypot (spam protection) -->
+      <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" />
+
+      <div class="grid">
+        <div class="field">
+          <input type="text" id="studentName" name="Student Name" placeholder=" " required />
+          <label for="studentName">Student Name *</label>
+          <small class="err"></small>
+        </div>
+
+        <div class="field">
+          <input type="date" id="dob" name="Date of Birth" required />
+          <label for="dob">Student's Date of Birth *</label>
+          <small class="err"></small>
+        </div>
+
+        <div class="fgroup" id="gender">
+          <span class="gl">Gender *</span>
+          <div class="chips">
+            <label class="chip"><input type="radio" name="Gender" value="Male" /><span>👦 Male</span></label>
+            <label class="chip"><input type="radio" name="Gender" value="Female" /><span>👧 Female</span></label>
+            <label class="chip"><input type="radio" name="Gender" value="Other" /><span>Other</span></label>
+          </div>
+          <small class="err"></small>
+        </div>
+
+        <div class="field">
+          <input type="text" id="fatherName" name="Father Name" placeholder=" " required />
+          <label for="fatherName">Father's Name *</label>
+          <small class="err"></small>
+        </div>
+
+        <div class="field">
+          <input type="text" id="motherName" name="Mother Name" placeholder=" " required />
+          <label for="motherName">Mother's Name *</label>
+          <small class="err"></small>
+        </div>
+
+        <div class="field">
+          <select id="className" name="Class for Admission" required>
+            <option value="" disabled selected hidden></option>
+            <option>Nursery</option><option>LKG</option><option>UKG</option>
+            <option>Class 1</option><option>Class 2</option><option>Class 3</option>
+            <option>Class 4</option><option>Class 5</option><option>Class 6</option>
+            <option>Class 7</option><option>Class 8</option><option>Class 9</option>
+            <option>Class 10</option><option>Class 11</option><option>Class 12</option>
+          </select>
+          <label for="className">Class for Admission *</label>
+          <small class="err"></small>
+        </div>
+
+        <div class="field">
+          <input type="email" id="email" name="email" placeholder=" " required />
+          <label for="email">Email Address *</label>
+          <small class="err"></small>
+        </div>
+
+        <div class="field">
+          <input type="tel" id="phone" name="Phone Number" placeholder=" " maxlength="10" inputmode="numeric" required />
+          <label for="phone">Phone Number *</label>
+          <small class="err"></small>
+        </div>
+
+        <div class="field full">
+          <textarea id="address" name="Full Address" rows="3" placeholder=" " required></textarea>
+          <label for="address">Full Address *</label>
+          <small class="err"></small>
+        </div>
+
+        <div class="field full">
+          <input type="text" id="prevSchool" name="Previous School (if any)" placeholder=" " />
+          <label for="prevSchool">Previous School (if any)</label>
+        </div>
+
+        <div class="fgroup" id="declare">
+          <div class="agree">
+            <input type="checkbox" id="declareBox" name="Declaration Accepted" value="Yes" />
+            <label for="declareBox" class="agree-text">I confirm that all<br />the details given<br />above are correct. *</label>
+          </div>
+          <small class="err"></small>
+        </div>
+      </div>
+
+      <button type="submit" class="btn btn-gold submit" id="submitBtn">
+        <span class="txt">Submit Application</span>
+        <span class="loader"></span>
+      </button>
+      <p class="note">Your information is safe with us. We will contact you soon after submission.</p>
+    </form>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section contact" id="contact">
+    <div class="title reveal">
+      <small>Get In Touch</small>
+      <h2>Contact Us</h2>
+      <i></i>
+    </div>
+    <div class="cards contact-cards">
+      <article class="card reveal"><div class="ico">📞</div><h3>Call Us</h3>
+        <p><a href="tel:+916208422640">6208422640</a><br /><a href="tel:+919769332940">9769332940</a><br /><a href="tel:+917488167082">7488167082</a></p></article>
+      <article class="card reveal"><div class="ico">📍</div><h3>Visit Us</h3>
+        <p>Nova International Academy<br />Bokaro</p></article>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <img src="logo.jpeg" alt="Nova logo" />
+    <h3>Nova International Academy</h3>
+    <p>Learn • Lead • Light the Future</p>
+    <small>Opening in the new session · © <span id="year"></span> Nova International Academy. All rights reserved.</small>
+  </footer>
+
+  <!-- SUCCESS / ERROR POPUP -->
+  <div class="modal" id="modal">
+    <div class="modal-box">
+      <div class="tick" id="modalIcon">✓</div>
+      <h3 id="modalTitle">Application Submitted!</h3>
+      <p id="modalMsg">Thank you. Our admission team will contact you soon.</p>
+      <button class="btn btn-gold" id="modalClose">Close</button>
+    </div>
+  </div>
+
+  <!-- SOUND CONTROLS -->
+  <div class="sound-box">
+    <button id="fxBtn" class="snd" title="Click sounds on/off" aria-label="Toggle click sounds">🔊</button>
+    <button id="musicBtn" class="snd" title="Background music on/off" aria-label="Toggle background music">🎵</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
